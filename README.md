@@ -120,98 +120,98 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper037.png
 ![](./wallpapers/Wallpaper037.png)
 
-## Wallpaper038.jpg
-![](./wallpapers/Wallpaper038.jpg)
+## Wallpaper038.png
+![](./wallpapers/Wallpaper038.png)
 
 ## Wallpaper039.png
 ![](./wallpapers/Wallpaper039.png)
 
-## Wallpaper040.jpg
-![](./wallpapers/Wallpaper040.jpg)
+## Wallpaper040.png
+![](./wallpapers/Wallpaper040.png)
 
 ## Wallpaper041.png
 ![](./wallpapers/Wallpaper041.png)
 
-## Wallpaper042.jpg
-![](./wallpapers/Wallpaper042.jpg)
+## Wallpaper042.png
+![](./wallpapers/Wallpaper042.png)
 
 ## Wallpaper043.png
 ![](./wallpapers/Wallpaper043.png)
 
-## Wallpaper044.jpg
-![](./wallpapers/Wallpaper044.jpg)
+## Wallpaper044.png
+![](./wallpapers/Wallpaper044.png)
 
-## Wallpaper045.jpg
-![](./wallpapers/Wallpaper045.jpg)
+## Wallpaper045.png
+![](./wallpapers/Wallpaper045.png)
 
 ## Wallpaper046.png
 ![](./wallpapers/Wallpaper046.png)
 
-## Wallpaper047.jpg
-![](./wallpapers/Wallpaper047.jpg)
+## Wallpaper047.png
+![](./wallpapers/Wallpaper047.png)
 
-## Wallpaper048.jpg
-![](./wallpapers/Wallpaper048.jpg)
+## Wallpaper048.png
+![](./wallpapers/Wallpaper048.png)
 
 ## Wallpaper049.png
 ![](./wallpapers/Wallpaper049.png)
 
-## Wallpaper050.jpg
-![](./wallpapers/Wallpaper050.jpg)
+## Wallpaper050.png
+![](./wallpapers/Wallpaper050.png)
 
 ## Wallpaper051.png
 ![](./wallpapers/Wallpaper051.png)
 
-## Wallpaper052.jpg
-![](./wallpapers/Wallpaper052.jpg)
+## Wallpaper052.png
+![](./wallpapers/Wallpaper052.png)
 
 ## Wallpaper053.png
 ![](./wallpapers/Wallpaper053.png)
 
-## Wallpaper054.jpg
-![](./wallpapers/Wallpaper054.jpg)
+## Wallpaper054.png
+![](./wallpapers/Wallpaper054.png)
 
 ## Wallpaper055.png
 ![](./wallpapers/Wallpaper055.png)
 
-## Wallpaper056.jpg
-![](./wallpapers/Wallpaper056.jpg)
+## Wallpaper056.png
+![](./wallpapers/Wallpaper056.png)
 
-## Wallpaper057.jpg
-![](./wallpapers/Wallpaper057.jpg)
+## Wallpaper057.png
+![](./wallpapers/Wallpaper057.png)
 
-## Wallpaper058.jpg
-![](./wallpapers/Wallpaper058.jpg)
+## Wallpaper058.png
+![](./wallpapers/Wallpaper058.png)
 
 ## Wallpaper059.png
 ![](./wallpapers/Wallpaper059.png)
 
-## Wallpaper060.jpg
-![](./wallpapers/Wallpaper060.jpg)
+## Wallpaper060.png
+![](./wallpapers/Wallpaper060.png)
 
 ## Wallpaper061.png
 ![](./wallpapers/Wallpaper061.png)
 
-## Wallpaper062.jpg
-![](./wallpapers/Wallpaper062.jpg)
+## Wallpaper062.png
+![](./wallpapers/Wallpaper062.png)
 
 ## Wallpaper063.png
 ![](./wallpapers/Wallpaper063.png)
 
-## Wallpaper064.jpg
-![](./wallpapers/Wallpaper064.jpg)
+## Wallpaper064.png
+![](./wallpapers/Wallpaper064.png)
 
-## Wallpaper065.jpg
-![](./wallpapers/Wallpaper065.jpg)
+## Wallpaper065.png
+![](./wallpapers/Wallpaper065.png)
 
 ## Wallpaper066.png
 ![](./wallpapers/Wallpaper066.png)
 
-## Wallpaper067.jpg
-![](./wallpapers/Wallpaper067.jpg)
+## Wallpaper067.png
+![](./wallpapers/Wallpaper067.png)
 
-## Wallpaper068.jpg
-![](./wallpapers/Wallpaper068.jpg)
+## Wallpaper068.png
+![](./wallpapers/Wallpaper068.png)
 
 ## Wallpaper069.png
 ![](./wallpapers/Wallpaper069.png)
@@ -219,65 +219,65 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper070.png
 ![](./wallpapers/Wallpaper070.png)
 
-## Wallpaper071.jpg
-![](./wallpapers/Wallpaper071.jpg)
+## Wallpaper071.png
+![](./wallpapers/Wallpaper071.png)
 
-## Wallpaper072.jpg
-![](./wallpapers/Wallpaper072.jpg)
+## Wallpaper072.png
+![](./wallpapers/Wallpaper072.png)
 
 ## Wallpaper073.png
 ![](./wallpapers/Wallpaper073.png)
 
-## Wallpaper074.jpg
-![](./wallpapers/Wallpaper074.jpg)
+## Wallpaper074.png
+![](./wallpapers/Wallpaper074.png)
 
 ## Wallpaper075.png
 ![](./wallpapers/Wallpaper075.png)
 
-## Wallpaper076.jpg
-![](./wallpapers/Wallpaper076.jpg)
+## Wallpaper076.png
+![](./wallpapers/Wallpaper076.png)
 
-## Wallpaper077.jpg
-![](./wallpapers/Wallpaper077.jpg)
+## Wallpaper077.png
+![](./wallpapers/Wallpaper077.png)
 
 ## Wallpaper078.png
 ![](./wallpapers/Wallpaper078.png)
 
-## Wallpaper079.jpg
-![](./wallpapers/Wallpaper079.jpg)
+## Wallpaper079.png
+![](./wallpapers/Wallpaper079.png)
 
 ## Wallpaper080.png
 ![](./wallpapers/Wallpaper080.png)
 
-## Wallpaper081.jpg
-![](./wallpapers/Wallpaper081.jpg)
+## Wallpaper081.png
+![](./wallpapers/Wallpaper081.png)
 
-## Wallpaper082.jpg
-![](./wallpapers/Wallpaper082.jpg)
+## Wallpaper082.png
+![](./wallpapers/Wallpaper082.png)
 
 ## Wallpaper083.png
 ![](./wallpapers/Wallpaper083.png)
 
-## Wallpaper084.jpg
-![](./wallpapers/Wallpaper084.jpg)
+## Wallpaper084.png
+![](./wallpapers/Wallpaper084.png)
 
 ## Wallpaper085.png
 ![](./wallpapers/Wallpaper085.png)
 
-## Wallpaper086.jpg
-![](./wallpapers/Wallpaper086.jpg)
+## Wallpaper086.png
+![](./wallpapers/Wallpaper086.png)
 
-## Wallpaper087.jpg
-![](./wallpapers/Wallpaper087.jpg)
+## Wallpaper087.png
+![](./wallpapers/Wallpaper087.png)
 
 ## Wallpaper088.png
 ![](./wallpapers/Wallpaper088.png)
 
-## Wallpaper089.jpg
-![](./wallpapers/Wallpaper089.jpg)
+## Wallpaper089.png
+![](./wallpapers/Wallpaper089.png)
 
-## Wallpaper090.jpg
-![](./wallpapers/Wallpaper090.jpg)
+## Wallpaper090.png
+![](./wallpapers/Wallpaper090.png)
 
 ## Wallpaper091.png
 ![](./wallpapers/Wallpaper091.png)
@@ -288,38 +288,38 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper093.png
 ![](./wallpapers/Wallpaper093.png)
 
-## Wallpaper094.jpeg
-![](./wallpapers/Wallpaper094.jpeg)
+## Wallpaper094.png
+![](./wallpapers/Wallpaper094.png)
 
-## Wallpaper095.jpeg
-![](./wallpapers/Wallpaper095.jpeg)
+## Wallpaper095.png
+![](./wallpapers/Wallpaper095.png)
 
 ## Wallpaper096.png
 ![](./wallpapers/Wallpaper096.png)
 
-## Wallpaper097.jpg
-![](./wallpapers/Wallpaper097.jpg)
+## Wallpaper097.png
+![](./wallpapers/Wallpaper097.png)
 
 ## Wallpaper098.png
 ![](./wallpapers/Wallpaper098.png)
 
-## Wallpaper099.jpeg
-![](./wallpapers/Wallpaper099.jpeg)
+## Wallpaper099.png
+![](./wallpapers/Wallpaper099.png)
 
-## Wallpaper100.jpg
-![](./wallpapers/Wallpaper100.jpg)
+## Wallpaper100.png
+![](./wallpapers/Wallpaper100.png)
 
 ## Wallpaper101.png
 ![](./wallpapers/Wallpaper101.png)
 
-## Wallpaper102.jpg
-![](./wallpapers/Wallpaper102.jpg)
+## Wallpaper102.png
+![](./wallpapers/Wallpaper102.png)
 
 ## Wallpaper103.png
 ![](./wallpapers/Wallpaper103.png)
 
-## Wallpaper104.jpg
-![](./wallpapers/Wallpaper104.jpg)
+## Wallpaper104.png
+![](./wallpapers/Wallpaper104.png)
 
 ## Wallpaper105.png
 ![](./wallpapers/Wallpaper105.png)
@@ -327,11 +327,11 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper106.png
 ![](./wallpapers/Wallpaper106.png)
 
-## Wallpaper107.jpg
-![](./wallpapers/Wallpaper107.jpg)
+## Wallpaper107.png
+![](./wallpapers/Wallpaper107.png)
 
-## Wallpaper108.jpg
-![](./wallpapers/Wallpaper108.jpg)
+## Wallpaper108.png
+![](./wallpapers/Wallpaper108.png)
 
 ## Wallpaper109.png
 ![](./wallpapers/Wallpaper109.png)
@@ -351,32 +351,32 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper114.png
 ![](./wallpapers/Wallpaper114.png)
 
-## Wallpaper115.jpeg
-![](./wallpapers/Wallpaper115.jpeg)
+## Wallpaper115.png
+![](./wallpapers/Wallpaper115.png)
 
 ## Wallpaper116.png
 ![](./wallpapers/Wallpaper116.png)
 
-## Wallpaper117.jpg
-![](./wallpapers/Wallpaper117.jpg)
+## Wallpaper117.png
+![](./wallpapers/Wallpaper117.png)
 
 ## Wallpaper118.png
 ![](./wallpapers/Wallpaper118.png)
 
-## Wallpaper119.jpg
-![](./wallpapers/Wallpaper119.jpg)
+## Wallpaper119.png
+![](./wallpapers/Wallpaper119.png)
 
-## Wallpaper120.jpg
-![](./wallpapers/Wallpaper120.jpg)
+## Wallpaper120.png
+![](./wallpapers/Wallpaper120.png)
 
-## Wallpaper121.jpg
-![](./wallpapers/Wallpaper121.jpg)
+## Wallpaper121.png
+![](./wallpapers/Wallpaper121.png)
 
 ## Wallpaper122.png
 ![](./wallpapers/Wallpaper122.png)
 
-## Wallpaper123.jpg
-![](./wallpapers/Wallpaper123.jpg)
+## Wallpaper123.png
+![](./wallpapers/Wallpaper123.png)
 
 ## Wallpaper124.png
 ![](./wallpapers/Wallpaper124.png)
@@ -513,8 +513,8 @@ These images reflect a range of styles and inspirations I've found meaningful or
 ## Wallpaper168.png
 ![](./wallpapers/Wallpaper168.png)
 
-## Wallpaper169.jpg
-![](./wallpapers/Wallpaper169.jpg)
+## Wallpaper169.png
+![](./wallpapers/Wallpaper169.png)
 
 ## Wallpaper170.png
 ![](./wallpapers/Wallpaper170.png)
@@ -527,4 +527,76 @@ These images reflect a range of styles and inspirations I've found meaningful or
 
 ## Wallpaper173.png
 ![](./wallpapers/Wallpaper173.png)
+
+## Wallpaper174.png
+![](./wallpapers/Wallpaper174.png)
+
+## Wallpaper175.png
+![](./wallpapers/Wallpaper175.png)
+
+## Wallpaper176.png
+![](./wallpapers/Wallpaper176.png)
+
+## Wallpaper177.png
+![](./wallpapers/Wallpaper177.png)
+
+## Wallpaper178.png
+![](./wallpapers/Wallpaper178.png)
+
+## Wallpaper179.png
+![](./wallpapers/Wallpaper179.png)
+
+## Wallpaper180.png
+![](./wallpapers/Wallpaper180.png)
+
+## Wallpaper181.png
+![](./wallpapers/Wallpaper181.png)
+
+## Wallpaper182.png
+![](./wallpapers/Wallpaper182.png)
+
+## Wallpaper183.png
+![](./wallpapers/Wallpaper183.png)
+
+## Wallpaper184.png
+![](./wallpapers/Wallpaper184.png)
+
+## Wallpaper185.png
+![](./wallpapers/Wallpaper185.png)
+
+## Wallpaper186.png
+![](./wallpapers/Wallpaper186.png)
+
+## Wallpaper187.png
+![](./wallpapers/Wallpaper187.png)
+
+## Wallpaper188.png
+![](./wallpapers/Wallpaper188.png)
+
+## Wallpaper189.png
+![](./wallpapers/Wallpaper189.png)
+
+## Wallpaper190.png
+![](./wallpapers/Wallpaper190.png)
+
+## Wallpaper191.png
+![](./wallpapers/Wallpaper191.png)
+
+## Wallpaper192.png
+![](./wallpapers/Wallpaper192.png)
+
+## Wallpaper193.png
+![](./wallpapers/Wallpaper193.png)
+
+## Wallpaper194.png
+![](./wallpapers/Wallpaper194.png)
+
+## Wallpaper195.png
+![](./wallpapers/Wallpaper195.png)
+
+## Wallpaper196.png
+![](./wallpapers/Wallpaper196.png)
+
+## Wallpaper197.png
+![](./wallpapers/Wallpaper197.png)
 
